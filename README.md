@@ -77,6 +77,7 @@ sudo apt install python3 python3-venv python3-pip libusb-1.0-0
 |---|---|
 | `05C6` | `9091` |
 | `0482` | `0A8D` |
+
 - ※vidとpidは端末実装や環境に合わせて変更して下さい。
 
 ### シリアルポートを指定
@@ -90,12 +91,13 @@ py diag_shell.py --port COM18 --shell
 Linux:
 
 ```bash
-python diag_shell.py --shell
+sudo env "PATH=$PATH" python3 diag_shell.py --shell
 ```
+
 ### USB/libusb を強制
 
 ```bash
-python diag_shell.py --usb --shell
+sudo env "PATH=$PATH" python3 diag_shell.py --usb --shell
 ```
 
 Windows で `--usb` を指定すると、通常起動時に行うシリアルポート優先の検索を行わず、USB/libusb 接続を試します。
@@ -105,7 +107,7 @@ Windows で `--usb` を指定すると、通常起動時に行うシリアルポ
 ### 1. シェルを起動
 
 ```bash
-python diag_shell.py --shell
+sudo env "PATH=$PATH" python3 diag_shell.py --shell
 ```
 
 接続に成功すると、検出したデバイスまたはポートの情報が表示されます。その後、通常起動時の処理として次の操作が行われます。
@@ -209,7 +211,7 @@ factory_mode_backup_YYYYMMDD_HHMMSS_microseconds.json
 ### バックアップファイルを指定して復元
 
 ```bash
-python diag_shell.py --restore --file factory_mode_backup_20261206_120000_123456.json
+sudo env "PATH=$PATH" python3 diag_shell.py --restore --file factory_mode_backup_20261206_120000_123456.json
 ```
 
 復元処理では、まず現在のフラグを読み取り、成功した場合は復元前の状態を次の形式で別途保存します。
