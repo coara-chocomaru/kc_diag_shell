@@ -117,8 +117,6 @@ sudo env "PATH=$PATH" python3 diag_shell.py --shell
 
 ### 2. コマンドを実行
 
-起動後は `diag:/#` のようなプロンプトが表示されます。入力したコマンドは端末側で実行されます。
-
 ```text
 [DIAG シェル]
   現在のディレクトリ: /
