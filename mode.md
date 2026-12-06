@@ -38,7 +38,9 @@ setprop persist.vendor.qfunc.mode 1
 private static final String KEY_RW_QFUNC_MODE = "rw_qfunc_mode";
 private static final String VALUE_BYPASS = "1";  // qfunc モード有効化（05C6:9091 になる）
 ```
+
 - [java](./rw_qfunc/)
+- 端末のpolicyによってはrootが無いと無理なので限定された端末になります。
 
 ### 2.3 sys.usb.config 直接変更
 
