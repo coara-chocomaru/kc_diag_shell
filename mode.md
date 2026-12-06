@@ -60,8 +60,8 @@ setprop sys.usb.config rndis,diag,modem,none,adb
 # Linux
 lsusb"
 
-#win
-デバイスマネージャーのCOMポートに(Qualcomm HS-USB)などがあるか確認。
+# win
+デバイスマネージャーのCOMポートに(Qualcomm HS-USB)などがあるか確認。"
 ```
 
 
