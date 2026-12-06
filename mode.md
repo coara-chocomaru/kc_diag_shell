@@ -71,7 +71,7 @@ lsusb
 | 症状 | 原因候補 | 対処 |
 |---|---|---|
 | `setprop` しても VID/PID が変わらない | 端末が該当コンフィグ未対応 | `init.kc.usb.rc` の定義を確認し、使用可能な値に変更 |
-| `diag_shell.py` がデバイスを見つけられない | VID/PID 不一致 | `lsusb` で実値を確認し、定義を更新 |
+| `diag_shell.py` がデバイスを見つけられない | VID/PID 不一致 | `lsusb` で実値を確認し、diag_shell側のvidとpidを更新 |
 | qfunc モードから戻らない | `persist.*` の永続化 | `setprop persist.vendor.qfunc.mode 0` で戻す |
 
 ---
