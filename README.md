@@ -1,8 +1,9 @@
 # Kyocera DIAG Shell
 
-Android 端末の DIAG インターフェースを使用して、ホスト PC から DIAG shell を実行するための Python ツールです。
+京セラAndroid 端末の DIAG接続を使用してPC から DIAG shell を実行するための Python ツールです。
 
 USB/libusb または DIAG シリアルポートを通じて端末へ接続し、端末側でコマンドを実行できます。起動時には Factory Mode フラグの読み取り・バックアップと `kcpermissive` フラグの書き込みを試みます。また、保存したバックアップからフラグを復元できます。
+- スナドラ端末限定です。
 
 ## 目次
 - [diagの入り方](./mode.md)
@@ -211,7 +212,7 @@ factory_mode_restore_backup_YYYYMMDD_HHMMSS_microseconds.json
 
 ### デバイスが見つからない
 
-1. 端末が DIAG インターフェースを公開していることを確認します。
+1. 端末が DIAG接続になっているか確認します。
 2. USB ケーブルがデータ通信に対応していることを確認します。
 3. Windows はデバイスマネージャーからQualcommのCOM ポートを確認します
 4. Linux は `lsusb` で `05c6:9091` または `0482:0a8d` が見えるか確認します。
