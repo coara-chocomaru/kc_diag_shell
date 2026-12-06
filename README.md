@@ -50,8 +50,6 @@ Python 3 をインストールした後、PowerShell またはコマンドプロ
 py -m pip install pyusb pyserial
 ```
 
-Windows では、COM ポートを明示する必要があります [`--port`](#オプション一覧) を使用してください。
-
 ### Ubuntu / Debian 系 Linux
 
 システムのパッケージ管理機能で Python と libusb ランタイムを用意します。
@@ -79,6 +77,7 @@ Windows:
 ```powershell(例)
 py diag_shell.py --port COM18 --shell
 ```
+- winでは--port指定が必ず必要です。
 
 Linux:
 
@@ -91,8 +90,6 @@ sudo env "PATH=$PATH" python3 diag_shell.py --shell
 ```bash
 sudo env "PATH=$PATH" python3 diag_shell.py --usb --shell
 ```
-
-Windows で `--usb` を指定すると、通常起動時に行うシリアルポート優先の検索を行わず、USB/libusb 接続を試します。
 
 ## 使い方
 
