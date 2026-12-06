@@ -54,8 +54,8 @@ setprop sys.usb.config rndis,diag,modem,none,adb
 # Linux
 lsusb"
 
-# macOS
-system_profiler SPUSBDataType | grep -A 5 -i "Vendor ID"
+#win
+デバイスマネージャーのCOMポートに(Qualcomm HS-USB)などがあるか確認。
 ```
 
 
