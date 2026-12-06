@@ -124,7 +124,7 @@ sudo env "PATH=$PATH" python3 diag_shell.py --shell
   現在のディレクトリ: /
   終了: Ctrl+C または 'exit'
 
-diag:/# getprop ro.build.version.release
+diag:/# getprop
 ...
 diag:/# pwd
 /
