@@ -32,7 +32,13 @@ setprop persist.vendor.qfunc.mode 1
 
 ### 2.2 qfunc モード（Java 側）
 
-`jp.kyocera.internal.clomask.Transfer.set` で `rw_qfunc_mode` を `1` にすると `05C6:9091` になる。
+`jp.kyocera.internal.clomask.Transfer,をリフレクションで叩き `rw_qfunc_mode` を `1` にすると `05C6:9091` になる。
+
+```bash
+private static final String KEY_RW_QFUNC_MODE = "rw_qfunc_mode";
+private static final String VALUE_BYPASS = "1";  // qfunc モード有効化（05C6:9091 になる）
+
+```
 
 ### 2.3 sys.usb.config 直接変更
 
