@@ -1,4 +1,4 @@
-# sys.usb.config に diag を含めたときの VID/PID 確認
+# diagの入り方
 
 `sys.usb.config` に `diag` を含む状態へ切り替えた際の VID/PID と、`diag_shell.py` 側の対応メモ。
 
