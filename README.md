@@ -23,8 +23,6 @@ USB/libusb または DIAG シリアルポートを通じて端末へ接続し、
 
 - USB/libusb による DIAG 接続
 - DIAG シリアルポートによる接続
-- Windows での DIAG COM ポート自動検出
-- USB 接続に失敗した場合のシリアル接続へのフォールバック（`--usb` 指定時を除く）
 - Factory Mode フラグの読み取り
 - 実行前の Factory Mode フラグの JSON バックアップ
 - `kcpermissive` フラグ（`0x04`）の書き込み
