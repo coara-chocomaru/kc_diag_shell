@@ -17,7 +17,7 @@
 | setprop（sys.usb.config） | `mass_storage,diag,modem,adb` | `0482:0a7a` |
 | setprop（sys.usb.config） | `rndis,diag,modem,none,adb` | `0482:0a8d` |
 
-> 端末・ファームウェアにより値は異なる場合があるのでvidとpidはpyを確認して書き換えて下さい。🙇💦
+> 端末・ファームウェアによりvidとpidは異なる場合があるのでpyを確認して書き換えて下さい。🙇💦
 
 ---
 
