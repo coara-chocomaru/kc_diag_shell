@@ -116,6 +116,14 @@ except ImportError:
 USB_IDS = (
     (0x05C6, 0x9091),
     (0x0482, 0x0A8D),
+    (0x0482, 0x0A7F),
+    (0x0482, 0x0A7A),
+    (0x0482, 0x0A79),
+    (0x0482, 0x0A8C),
+    (0x0482, 0x0A77),
+    (0x0482, 0x0A78),
+    (0x0482, 0x0A7D),
+    (0x0482, 0x0A7E),
 )
 
 DIAG_SUBSYS_CMD_F = 0x4B
@@ -1299,11 +1307,14 @@ class DiagShell:
 
 
 def _report_backup(ok, flags, prefix):
-    if ok:
-        path = save_backup(flags, prefix=prefix)
-        print(f"[バックアップ] {path} に 0x{flags:08x} を保存しました。")
-    else:
+    if not ok:
         print("[警告] 現在のフラグを読み取れませんでした。バックアップは作成されません。")
+        return
+    if flags == FACTORY_PERMISSIVE:
+        print(f"[情報] 現在のフラグは 0x{flags:08x} のためバックアップをスキップします。")
+        return
+    path = save_backup(flags, prefix=prefix)
+    print(f"[バックアップ] {path} に 0x{flags:08x} を保存しました。")
 
 
 def _run_restore(transport, args):
@@ -1381,7 +1392,7 @@ def main():
     if transport is None:
         print("エラー: デバイスが見つかりません。")
         print("Windows では Qualcomm HS-USB Diagnostics の COM ポートを --port COMxx で指定できます。")
-        print("Linux では lsusb で VID:PID (05C6:9091 / 0482:0A8D) を確認してください。")
+        print("Linux では lsusb で VID:PID を確認してください (対応一覧は USB_IDS を参照)。")
         sys.exit(1)
 
     print(f"デバイス: {transport.label} [{transport.detail}]")
